@@ -1,2 +1,0 @@
-# Personal portfolio
-Static site; no build tooling or external assets. Open index.html locally. Review CV and project descriptions before publishing. To deploy: create a public repository named olloffgit.github.io, upload index.html, cv.pdf and .nojekyll to its main branch, then enable GitHub Pages from main / root in Settings > Pages. Do not upload private project repositories or audit reports. Proposed address: https://olloffgit.github.io/ (availability not verified).
