@@ -6,9 +6,9 @@
 
 **Enterprise networking · Infrastructure as Code · AI-assisted engineering**
 
-![11+ years of experience](https://img.shields.io/badge/11%2B%20years%20of%20experience-0F2742?style=for-the-badge) ![CCNP Enterprise](https://img.shields.io/badge/CCNP%20Enterprise-1675B9?style=for-the-badge&logo=cisco&logoColor=white) ![AI + IaC](https://img.shields.io/badge/AI%20%2B%20IaC-176B87?style=for-the-badge)
+<a><img alt="11+ years of experience" src="https://img.shields.io/badge/11%2B%20years%20of%20experience-0F2742?style=for-the-badge" /></a> <a><img alt="CCNP Enterprise" src="https://img.shields.io/badge/CCNP%20Enterprise-1675B9?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" /></a> <a><img alt="AI + IaC" src="https://img.shields.io/badge/AI%20%2B%20IaC-176B87?style=for-the-badge" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0077B5?style=for-the-badge&logo=githubpages&logoColor=white)](https://olloffgit.github.io) [![Download CV](https://img.shields.io/badge/Download%20CV-176B87?style=for-the-badge)](https://olloffgit.github.io/cv.pdf) [![Certifications](https://img.shields.io/badge/Certifications-A64D00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/olloff-denuyschen)
+
 
 </div>
 
@@ -24,23 +24,23 @@ My focus is on building reliable, scalable and repeatable network automation wor
 
 ### Enterprise & data centre networking
 
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white) ![Fortinet](https://img.shields.io/badge/Fortinet-C8102E?style=for-the-badge&logo=fortinet&logoColor=white) ![NVIDIA Cumulus](https://img.shields.io/badge/NVIDIA%20Cumulus-467900?style=for-the-badge&logo=nvidia&logoColor=white)
+<a><img alt="Cisco" src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" /></a> <a><img alt="Fortinet" src="https://img.shields.io/badge/Fortinet-C8102E?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white" /></a> <a><img alt="NVIDIA Cumulus" src="https://img.shields.io/badge/NVIDIA%20Cumulus-467900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" /></a>
 
 Enterprise networking, data centre migrations, network assurance, validation and verification.
 
 ### Automation & Infrastructure as Code
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-24292F?style=for-the-badge&logo=ansible&logoColor=white) ![NetBox](https://img.shields.io/badge/NetBox-0077A8?style=for-the-badge&logo=netbox&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-34516B?style=for-the-badge)
+<a><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" /></a> <a><img alt="Ansible" src="https://img.shields.io/badge/Ansible-24292F?style=for-the-badge&amp;logo=ansible&amp;logoColor=white" /></a> <a><img alt="NetBox" src="https://img.shields.io/badge/NetBox-0077A8?style=for-the-badge&amp;logo=netbox&amp;logoColor=white" /></a> <a><img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-34516B?style=for-the-badge" /></a>
 
 Source-of-Truth-driven workflows, network provisioning and repeatable validation.
 
 ### CI/CD & engineering workflows
 
-![GitLab](https://img.shields.io/badge/GitLab-A84418?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge)
+<a><img alt="GitLab" src="https://img.shields.io/badge/GitLab-A84418?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" /></a> <a><img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a> <a><img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge" /></a>
 
 ### AI-assisted engineering
 
-![AI Agents](https://img.shields.io/badge/AI%20Agents-176B87?style=for-the-badge) ![MCP Integration](https://img.shields.io/badge/MCP%20Integration-34516B?style=for-the-badge) ![LLM Orchestration](https://img.shields.io/badge/LLM%20Orchestration-5161A8?style=for-the-badge)
+<a><img alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-176B87?style=for-the-badge" /></a> <a><img alt="MCP Integration" src="https://img.shields.io/badge/MCP%20Integration-34516B?style=for-the-badge" /></a> <a><img alt="LLM Orchestration" src="https://img.shields.io/badge/LLM%20Orchestration-5161A8?style=for-the-badge" /></a>
 
 AI-assisted diagnostics and human-reviewed AI output.
 
